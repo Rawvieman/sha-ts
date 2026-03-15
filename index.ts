@@ -8,8 +8,7 @@ const main = async () => {
     console.log("file doesnt exist");
     return;
   }
-  const data = await readFile(path);
-  const finalHash = sha256(Buffer.from(data));
+  const finalHash = sha256(await readFile(path));
   console.log("sha 256:", finalHash);
 };
 
