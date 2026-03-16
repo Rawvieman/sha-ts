@@ -1,5 +1,5 @@
 import { existsSync } from "node:fs";
-import { sha256 } from "./src";
+import { sha256, sha512 } from "./src";
 import { readFile } from "node:fs/promises";
 
 const main = async () => {
@@ -8,8 +8,11 @@ const main = async () => {
     console.log("file doesnt exist");
     return;
   }
-  const finalHash = sha256(await readFile(path));
-  console.log("sha 256:", finalHash);
+  const data = await readFile(path);
+  const sha256Hash = sha256(data);
+  console.log("sha 256:", sha256Hash);
+  const sha512Hash = sha512(data);
+  console.log("sha 512:", sha512Hash);
 };
 
 main();

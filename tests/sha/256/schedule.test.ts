@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { padContent, messageSchedule, sigma0, sigma1 } from "../src";
+import { padContent, messageSchedule, sigma0, sigma1 } from "../../../src";
 
 // helper to get the first block of a message
 const firstBlock = (msg: string) => {

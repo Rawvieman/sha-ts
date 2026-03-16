@@ -1,5 +1,4 @@
 export const padContent = (data: Buffer) => {
-  // last 8 bytes are reserved for the length
   const originalLength = data.length * 8; // in bits
   const currPosition = (data.length + 1) % 64;
   const padLength = (56 - currPosition + 64) % 64;

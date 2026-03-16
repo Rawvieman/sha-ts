@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { padContent } from "../src"; // export padContent from index.ts
+import { padContent } from "../../../src/sha/256/pad"; // export padContent from index.ts
 
 describe("padContent", () => {
   it("output is always a multiple of 64 bytes", () => {
