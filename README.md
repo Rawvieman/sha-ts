@@ -1,1 +1,1 @@
-implementing sha 256 in typescript
+implementing popular hasing algorithms in typescript
